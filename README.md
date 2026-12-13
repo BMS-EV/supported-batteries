@@ -1,13 +1,13 @@
 # Supported EV Batteries
 
-Public database of **70 battery/BMS profiles** supported by [BMS-EV](https://bms-ev.com/) controllers for reuse as home stationary energy storage.
+Public database of **100 battery/BMS profiles** supported by [BMS-EV](https://bms-ev.com/) controllers for reuse as home stationary energy storage.
 
 **Full documentation:** [docs.bms-ev.com/batteries/](https://docs.bms-ev.com/batteries/)  
 **Interactive matrix:** [docs.bms-ev.com/compatibility/](https://docs.bms-ev.com/compatibility/)
 
 ## Data
 
-- [batteries.csv](batteries.csv) — machine-readable list of all 70 supported profiles (65 OEM EV pack profiles + 3 DIY aftermarket-BMS profiles + 2 OEM stationary battery profiles), with the count of compatible inverters per profile
+- [batteries.csv](batteries.csv) — machine-readable list of all 100 supported profiles (85 OEM EV/PHEV pack profiles + 8 DIY aftermarket-BMS profiles + 7 OEM stationary battery profiles), with the count of compatible inverters per profile
 
 ## By manufacturer
 
@@ -28,7 +28,7 @@ Public database of **70 battery/BMS profiles** supported by [BMS-EV](https://bms
 
 ## Compatibility Matrix
 
-Full **70 battery/BMS profiles × 56 inverter variants** matrix (3,768 pairs): https://docs.bms-ev.com/compatibility/
+Full **100 battery/BMS profiles × 56 inverter variants** matrix (5,388 pairs): https://docs.bms-ev.com/compatibility/
 
 Machine-readable: [supported-inverters](https://github.com/BMS-EV/supported-inverters) · [full compatibility CSV](https://github.com/BMS-EV/bms-ev-docs/blob/main/compatibility.csv)
 
@@ -48,6 +48,6 @@ Missing a battery? Have you successfully installed one that isn't listed? [Open 
 
 ## Counting basis
 
-The 70 figure counts firmware profiles, not OEM EV pack variants alone: 65 OEM EV pack profiles plus 5 DIY/stationary BMS profiles (Orion, RJXZS, SimpBMS, FoxESS HV2600, Pylon HV). The `profile_type` column in [batteries.csv](batteries.csv) distinguishes them.
+The 100 figure counts firmware profiles, not OEM EV pack variants alone: 85 OEM EV/PHEV pack profiles plus 15 DIY aftermarket-BMS and OEM stationary battery profiles (e.g. Orion, RJXZS, SimpBMS, Daly, ENNOID, FoxESS HV2600, Pylon HV, BYD Battery-Box Premium). The `profile_type` column in [batteries.csv](batteries.csv) distinguishes them.
 
 **Correction, 2026-09-19.** Earlier versions published 73 profiles. Three entries were naming duplicates of existing profiles (Citroen Spacetourer EV, MG ZS EV, Toyota Proace EV), introduced by the WooCommerce catalogue export where one product can appear under more than one category. They were removed; their full profiles remain under the canonical names.
